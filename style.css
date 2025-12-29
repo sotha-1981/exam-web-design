@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0;
+    color: white;
+    text-align: center;
+}
+.section1{
+    background-color: lightgrey;
+    padding: 50px;
+}
+.navbar{
+    background-color: #8c0000;
+    color: white;
+    padding: 30px 0px 30px 200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    font-weight: bold;
+    font-size: 25px;
+}
+.nav-links a{
+    color: white;
+    font-size: 25px;
+    text-decoration: none;
+    margin-left: 30px;
+}
+.nav-links{
+    padding: 0 200px;
+}
+.hero-section{
+    background-color: #d11a1a;
+    width: 50%;
+    margin: 50px auto;
+    padding: 100px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.boxes-section{
+    width: 90%;
+    margin: 50px auto;
+    padding: 20px;
+}
+.box{
+    background-color: #a00000;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+}
+.top-row{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+.top-row .box{
+    flex-grow: 1;
+    height: 150px;
+}
+.bottom-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+.footer{
+    background-color: #8c0000;
+    color: white;
+    padding: 20px;
+}
